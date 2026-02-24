@@ -11,3 +11,21 @@ in APPPATH\Views\admin_list_news.php on line 1.
  8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
  9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
 10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-02-24 01:45:46 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'CIURRENT_TIMESTAMP,
+	CONSTRAINT `pk_media` PRIMARY KEY(`id`)
+) DEFAULT CHARACTER' at line 7 in C:\laragon\www\ci_news\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\ci_news\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `m...', 0)
+#1 C:\laragon\www\ci_news\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `m...')
+#2 C:\laragon\www\ci_news\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `m...')
+#3 C:\laragon\www\ci_news\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `m...')
+#4 C:\laragon\www\ci_news\app\Database\Migrations\2026-02-24-013505_Media.php(25): CodeIgniter\Database\Forge->createTable('media', true)
+#5 C:\laragon\www\ci_news\system\Database\MigrationRunner.php(874): App\Database\Migrations\Media->up()
+#6 C:\laragon\www\ci_news\system\Database\MigrationRunner.php(180): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 C:\laragon\www\ci_news\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\laragon\www\ci_news\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\laragon\www\ci_news\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\laragon\www\ci_news\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 C:\laragon\www\ci_news\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 C:\laragon\www\ci_news\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
