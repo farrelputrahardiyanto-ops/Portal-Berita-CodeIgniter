@@ -1,0 +1,14 @@
+CRITICAL - 2026-01-25 05:05:19 --> ErrorException: Undefined variable $data_faqs
+[Method: GET, Route: faqs]
+in APPPATH\Views\faqs.php on line 61.
+ 1 APPPATH\Views\faqs.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data_faqs', 'C:\\laragon\\www\\ci4\\app\\Views\\faqs.php', 61)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\laragon\\www\\ci4\\app\\Views\\faqs.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('faqs', [], true)
+ 5 APPPATH\Controllers\Page.php(34): view('faqs', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Page->faqs()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Page))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

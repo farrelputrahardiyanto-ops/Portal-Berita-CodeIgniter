@@ -1,0 +1,13 @@
+CRITICAL - 2026-02-24 00:27:42 --> Error: Call to undefined method CodeIgniter\View\View::extand()
+[Method: GET, Route: admin/news]
+in APPPATH\Views\admin_list_news.php on line 1.
+ 1 SYSTEMPATH\View\View.php(226): include()
+ 2 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('admin_list_news', [], true)
+ 4 APPPATH\Controllers\NewsAdmin.php(14): view('admin_list_news', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\NewsAdmin->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\NewsAdmin))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
